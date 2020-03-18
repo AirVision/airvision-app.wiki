@@ -24,14 +24,13 @@ To do this follow the following guide:
 ## Third step
 The third and last steps in the process are:
 
-1. Open your editor by choice
-2. Connect your smartphone or open your emulator
+1. Connect your smartphone or open your emulator
+2. Open an editor by choice.
 3. Open or create a Flutter project 
-4. Open an editor by choice.
-  *  If you have chosen Android Studio
+  *  If you have chosen **Android Studio** as your editor
    * Press start in the top right of android studio it looks something like the following:
    ![](https://i.stack.imgur.com/HMsoT.png "Android Studio Run")
-  * If you have chosen Visual Studio Code
+  * If you have chosen **Visual Studio Code** as your editor
   * Press ctrl+f5 while you are looking at a Dart file, a menu will open giving you the feedback that the Flutter app is running. 
   * The menu looks like the following:
  ![](https://i.stack.imgur.com/LR9So.png "Visual Studio Code Run Menu")
